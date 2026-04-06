@@ -1,0 +1,58 @@
+# Dependency directories
+node_modules/
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+coverage/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Package manager files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Temporary files
+tmp/
+temp/
+
+# Cache folders
+.cache/
+.parcel-cache/
+.eslintcache
+
+# Public assets (usually don't need formatting)
+public/
+uploads/
+
+# Generated files
+*.min.js
+*.bundle.js
+
+# Prisma (if used)
+prisma/migrations/
+
+# Swagger generated docs (if applicable)
+swagger-output.json
+swagger.json
+
+# Docker
+docker-compose.override.yml
